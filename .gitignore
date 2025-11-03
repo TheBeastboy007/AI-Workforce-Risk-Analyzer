@@ -1,0 +1,19 @@
+# Ignore large or sensitive files
+data/raw/
+data/processed/*.csv
+!data/processed/updated_whole_dataset.csv
+
+data/processed/features/
+data/processed/embeddings_features/
+models/
+reports/
+__pycache__/
+*.pyc
+*.pkl
+*.npy
+*.joblib
+*.log
+.env
+.venv/
+node_modules/
+.DS_Store
